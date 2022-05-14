@@ -1,0 +1,2 @@
+- Show me the time - Show the current time.
+- exit - Exit the program.
